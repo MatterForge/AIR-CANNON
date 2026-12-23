@@ -1,6 +1,6 @@
 # AIR CANNON
 ### Created By: The Matter Forge
-#### **Date:** 12/2025
+#### PROJECT PERIOD: 10/2024 - 12/2024
 
 <img src="photos/showcase.jpg" width="50%">
 
